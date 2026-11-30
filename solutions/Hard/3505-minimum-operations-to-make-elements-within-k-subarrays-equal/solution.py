@@ -3,8 +3,8 @@
 # Difficulty: Hard
 # Tags     : Array, Hash Table, Math, Dynamic Programming, Sliding Window, Heap (Priority Queue)
 # Link     : https://leetcode.com/problems/minimum-operations-to-make-elements-within-k-subarrays-equal/
-# Runtime  : 3007 ms (beats 68%)
-# Memory   : 40620000 (beats 77%)
+# Runtime  : 2998 ms (beats 69%)
+# Memory   : 39800000 (beats 83%)
 # Language : python3
 # Copyright: (c) 2026 karthi206. All rights reserved.
 # Synced by: leetie
