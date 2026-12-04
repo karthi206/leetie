@@ -3,8 +3,8 @@
 # Difficulty: Easy
 # Tags     : Two Pointers, String
 # Link     : https://leetcode.com/problems/first-matching-character-from-both-ends/
-# Runtime  : 0 ms (beats 100%)
-# Memory   : 19244000 (beats 25%)
+# Runtime  : 1 ms (beats 33%)
+# Memory   : 19168000 (beats 56%)
 # Language : python3
 # Copyright: (c) 2026 karthi206. All rights reserved.
 # Synced by: leetie
