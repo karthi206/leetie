@@ -3,25 +3,28 @@
 # Difficulty: Medium
 # Tags     : Array, Hash Table, String
 # Link     : https://leetcode.com/problems/find-duplicate-file-in-system/
-# Runtime  : 19 ms (beats 65%)
-# Memory   : 26288000 (beats 82%)
-# Language : python3
+# Runtime  : 29 ms (beats 84%)
+# Memory   : 20208000 (beats 66%)
+# Language : python
 # Copyright: (c) 2026 karthi206. All rights reserved.
 # Synced by: leetie
 # ──────────────────────────────────────────────────
 
-class Solution:
-    def findDuplicate(self, paths: List[str]) -> List[List[str]]:
-
-        d = defaultdict(list)
-
-        for s in paths:             
-            s = s.split(' ')                # parse the string: first component is   
-            path = s.pop(0)                 # the path; the other components are files
-
-            for file in s:
-                idx = file.index('(')       # Build a dict of files with key = file content
-                d[file[idx:]].append(path+'/'+file[:idx]) 
-
-                                            # return the dict values for keys w/ > 1 files
-        return [d[i] for i in d.keys() if len(d[i]) > 1]
+from collections import defaultdict
+class Solution(object):
+    def findDuplicate(self, paths):
+        content_map=defaultdict(list)
+        for path in paths:
+            part=path.split()
+            directory=part[0]
+            for file_info in part[1:]:
+                name,content=file_info.split('(')
+                content=content[:-1]
+                full_path=directory+"/"+name
+                content_map[content].append(full_path)
+        result=[]
+        for file in content_map.values():
+            if len(file)>1:
+                result.append(file)
+        return result 
+        
