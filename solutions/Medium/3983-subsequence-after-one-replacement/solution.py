@@ -3,8 +3,8 @@
 # Difficulty: Medium
 # Tags     : Two Pointers, String
 # Link     : https://leetcode.com/problems/subsequence-after-one-replacement/
-# Runtime  : 195 ms (beats 79%)
-# Memory   : 19816000 (beats 98%)
+# Runtime  : 212 ms (beats 72%)
+# Memory   : 19880000 (beats 98%)
 # Language : python3
 # Copyright: (c) 2026 karthi206. All rights reserved.
 # Synced by: leetie
