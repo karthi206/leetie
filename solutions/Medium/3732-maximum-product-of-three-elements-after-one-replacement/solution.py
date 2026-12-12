@@ -3,8 +3,8 @@
 # Difficulty: Medium
 # Tags     : Array, Math, Greedy, Sorting
 # Link     : https://leetcode.com/problems/maximum-product-of-three-elements-after-one-replacement/
-# Runtime  : 96 ms (beats 51%)
-# Memory   : 31868000 (beats 62%)
+# Runtime  : 99 ms (beats 48%)
+# Memory   : 32008000 (beats 29%)
 # Language : python3
 # Copyright: (c) 2026 karthi206. All rights reserved.
 # Synced by: leetie
