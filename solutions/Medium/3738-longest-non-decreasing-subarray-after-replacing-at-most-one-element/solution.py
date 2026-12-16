@@ -3,8 +3,8 @@
 # Difficulty: Medium
 # Tags     : Array, Dynamic Programming
 # Link     : https://leetcode.com/problems/longest-non-decreasing-subarray-after-replacing-at-most-one-element/
-# Runtime  : 0 ms (beats 0%)
-# Memory   : 19132000 (beats 0%)
+# Runtime  : 391 ms (beats 70%)
+# Memory   : 35948000 (beats 20%)
 # Language : python3
 # Copyright: (c) 2026 karthi206. All rights reserved.
 # Synced by: leetie
