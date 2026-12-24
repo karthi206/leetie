@@ -4,12 +4,13 @@
 # Tags     : Math, Brainteaser
 # Link     : https://leetcode.com/problems/bulb-switcher/
 # Runtime  : 0 ms (beats 100%)
-# Memory   : 19300000 (beats 53%)
+# Memory   : 19320000 (beats 5%)
 # Language : python3
 # Copyright: (c) 2026 karthi206. All rights reserved.
 # Synced by: leetie
 # ──────────────────────────────────────────────────
 
+import math
 class Solution:
     def bulbSwitch(self, n: int) -> int:
-        return int(n**(1/2))
+        return math.isqrt(n)
