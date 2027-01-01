@@ -3,8 +3,8 @@
 # Difficulty: Easy
 # Tags     : Binary Search, Interactive
 # Link     : https://leetcode.com/problems/first-bad-version/
-# Runtime  : 48 ms (beats 34%)
-# Memory   : 19348000 (beats 5%)
+# Runtime  : 45 ms (beats 65%)
+# Memory   : 19336000 (beats 5%)
 # Language : python3
 # Copyright: (c) 2027 karthi206. All rights reserved.
 # Synced by: leetie
@@ -18,7 +18,7 @@ class Solution:
         left=1
         right=n
         while left < right:
-            mid=left+(right-left)//2
+            mid=(left+right)//2
             if isBadVersion(mid):
                 right=mid
             else:
